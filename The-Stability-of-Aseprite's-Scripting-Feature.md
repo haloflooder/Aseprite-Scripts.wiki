@@ -1,0 +1,11 @@
+<h1>How Stable is Aseprite's Scripting Feature?</h1>
+<p>Aseprite's scripting feature is unstable depending on what you write in a script. I do understand that Aseprite's scripting feature is still a experimental thing and it's still a WIP for the most part. As of Aseprite version 1.2.9, it uses Javascript for the scripting but they already switched the scripting language to LUA for the next version.<p>
+<p>Inefficient code in the script will make Aseprite run slow but efficient code can also make Aseprite run slow as well. The speed really depends on what you're doing in the script. Getting pixels from an image is pretty fast but placing down pixels can be slow depending on what you're doing. There are wonky ways to fix how slow the script will run.</p>
+
+<h1>Demonstrating How Stable Scripts Are</h1>
+<p>This script <a href="https://github.com/haloflooder/Aseprite-Scripts/blob/master/Scripts%20(JS)/demo_script.js">HERE</a> have many examples of what you can do with Aseprite scripts. It also serves as a document for the Aseprite scripting API as well. <b>DO NOT USE THIS SCRIPT ON YOUR EXISTING PROJECT.</b> Some functions in the script can crash Aseprite since there is one a bug with images. I am not responsible for whatever happens to your project.</p>
+
+<h1>Bugs with images</h1>
+<p>Currently, there is a very unstable bug with the image api. If you create a new empty document with a size of 128x128. The image size will show as 128x128. If you draw a a single pixel on it, the image size will be 1x1. Same thing applies when you draw a few pixels on the screen like in the image below.</p>
+<img src="https://i.imgur.com/cWAFdE4.png">
+<p>If you use a script to draw outside of the image, Aseprite will crash. The crashing issue would've been easily preventable if there was an X and Y property with an image but there currently isn't one. This issue alone makes the scripting feature extremely unstable if you were to use scripting to manipulate images. There is currently no workaround to this problem to my knowledge.</p>
