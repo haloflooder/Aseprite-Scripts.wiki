@@ -13,7 +13,8 @@
 <h1>Weird Things That Speeds Up a Script</h1>
 <p>I created a function that creates a checkerboard pattern on the image. The initial code was sloppy and inefficient. It took the script 230ms to execute on an image that's 128x128. Keep in mind that all the scripts I will run will be executed on an empty document with the size of 128x128. The speed of the code execution was very slow compared to just completely filling in the image with a solid color.<p>
 <details><summary>Show code</summary>
-  <pre><code>
+
+```
 function checkerboardVersionOne(selection) {
 	// Initialize the required variables for the script
 	var dotx = true;
@@ -40,11 +41,13 @@ function checkerboardVersionOne(selection) {
 	}
 	console.log("Executed Checkerboard v1");
 }
-  </code></pre>
+```
+
 </details><br>
 <p>I cleaned up the code so it's more efficient but the execution time was still about the same.<p>
 <details><summary>Show code</summary>
-  <pre><code>
+
+```
 function checkerboardVersionTwo(selection) {
 	// Initialize the required variables for the script
 	var dotCol = col.rgba(0,0,0,255); // Creates the color black
@@ -58,11 +61,13 @@ function checkerboardVersionTwo(selection) {
 	}
 	console.log("Executed Checkerboard v2");
 }
-  </code></pre>
+```
+
 </details><br>
 <p>This one was just an experiment to see how fast the code would execute. It obviously looks like it was poorly done but it's just an experiment. The code execution for this code block was only slightly faster than the previous two by only 14ms.</p>
 <details><summary>Show code</summary>
-  <pre><code>
+
+```
 function checkerboardVersionThree(selection) {
 	// Initialize the required variables for the script
 	var dotCol = col.rgba(0,0,0,255); // Creates the color black
@@ -86,11 +91,13 @@ function checkerboardVersionThree(selection) {
 	}
 	console.log("Executed Checkerboard v3");
 }
-  </code></pre>
+```
+
 </details><br>
 <p>I was about the give up on the speed but I decided to do something silly. Instead of drawing every other pixel, I decided to draw on every pixel on the image to see what it does. To keep the transparency between each black pixel, I used the image api to get the pixel at the x,y coordinate and re-draw the pixel at the same coordinate to fill in the space.</p>
 <details><summary>Show code</summary>
-  <pre><code>
+
+```
 function checkerboardVersionFour(selection) {
 	// Initialize the required variables for the script
 	var dotCol = col.rgba(0,0,0,255); // Creates the color black
@@ -107,7 +114,11 @@ function checkerboardVersionFour(selection) {
 	}
 	console.log("Executed Checkerboard v4");
 }
-  </code></pre>
+```
+
 </details><br>
 <p>To my surprise, drawing on every pixel did the trick. It took Aseprite 16ms to render the checkerboard pattern which is about 14 times faster than the first iteration of the code. I'm not sure why this fixed the slow script execution. You would think that only drawing half the amount of pixels would be faster, but this was not the case. Here's a gif of the final result.</p>
 <img src="https://i.imgur.com/WgQAyCJ.gif">
+
+<h1>Minor Bug With Selections</h1>
+If you make a new selection with a script. Aseprite won't render the new selection onto the screen but the new selection is still valid.
