@@ -13,12 +13,13 @@
     - You also have the ability to analyze part of an image by using the select tool! (But see the  bug section first)
   </p>
   <h1>Limitation</h1>
-  <p>This script can only get the stats from the current layer you selected. The API isn't flexible enough for the script to get the stats from the entire image. To get the stats for the entire image, you need to flatten the layers to 1 layer.
+  <p>This script can only get the stats from the current layer you selected. The API isn't flexible enough for the script to get the stats from the entire image. To get the stats for the entire image, you need to flatten the layers to 1 layer.<p>
   <h1>DISCLAIMER</h1>
   <p><b>DO NOT</b> use this script with an image with lots and lots of colors or <b>LARGE</b> images otherwise you will run the risk of crashing Aseprite. Pixel art should be fine for the most part unless you have more than 1000 colors.<br>
   <b>Save your project before you use the script!</b></p>
   <h1>Bugs</h1>
-  <p>Aseprite crashes if the active layer you selected is only partially full. So there needs to be a background in the layer in order for the script to not crash Aseprite. The bug is caused by Aseprite's scripting ability so this issue cannot be fixed until Aseprite fixes the bug.</p>
+  <p>Aseprite crashes if the active layer you selected is only partially full. So there needs to be a background in the layer in order for the script to not crash Aseprite. The bug is caused by Aseprite's scripting ability so this issue cannot be fixed until Aseprite fixes the bug.<br>
+  The selection feature only works with a single rectangle selection. Wands, polygons, multiple selections, etc won't work since the Aseprite scripting feature is still a WIP.</p></p>
   <h1>Requirements</h1>
   <p>Aseprite version v1.2.9<br>A text editing tool such as Notepad++, Atom, etc. Also, for the sake of your sanity. Don't use Microsoft Notepad.<br>And some effort</p>
   <h1>Installation</h1>
