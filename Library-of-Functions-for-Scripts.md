@@ -2,8 +2,8 @@ I made some functions that are useful for Aseprite. Currently, the functions can
 
 # List of Functions:
 - [HSV to RGB Converter](##HSV-to-RGB-Converter)
-- [RGB to HSV Converter]()
-- [Text Spacer (For making cleaner console outputs)]()
+- [RGB to HSV Converter](##RGB-to-HSV-Converter)
+- [Text Spacer (For making cleaner console outputs)](##Text-Spacer-(For-making-cleaner-console-outputs))
 
 ## HSV to RGB Converter
 This function converts HSV values to RGB values. This is useful for analyzing colors or whatever else you might need it for.
