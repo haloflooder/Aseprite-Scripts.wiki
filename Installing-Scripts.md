@@ -1,7 +1,16 @@
-# How to Install Scripts to Aseprite
-This page will teach you how to install scripts to Aseprite! However, if your version of Aseprite is newer than Aseprite v1.2.9. You cannot use the JS version of the scripts. The scripts will be ported over to the newer version whenever possible.
+# How to Install Scripts to Aseprite v1.2.10
+In Aseprite, click File -> Scripts -> Open Scripts Folder. A folder should pop up and that's where you're going to be dragging the lua files into. After you add the files, make sure to restart Aseprite so Aseprite shows it in the Scripts menu.
 
-# Locating the Aseprite Folder
+**NOTE:** Javascript (.js) files no longer with Aseprite starting with v1.2.10. You can only use lua (.lua) files with Aseprite v1.2.10+.
+
+![](https://i.imgur.com/VZUK811.png)
+
+![](https://i.imgur.com/cfyYhup.png)
+
+# How to Install Scripts to Aseprite v1.2.9
+The section below will teach you how to install scripts to Aseprite v1.2.9! However, you can't use .lua files with Aseprite v1.2.9.
+
+## Locating the Aseprite Folder
 First, we need to open the folder where Aseprite is installed. To do this, go the the edit menu located at top of the Aseprite program. Then click on Preferences that should be at the bottom of the menu.<br>
 ![](https://i.imgur.com/vb20V2g.png)<br>
 A preference window should pop up and you need to go to Extensions located at the left side of the window. You should now see a list of palettes. Click of any one of them and click the Open Folder button.<br>
@@ -17,13 +26,13 @@ Now we want to add some items to it so we can run custom scripts on Aseprite. Th
 ![](https://i.imgur.com/TnZ3uqY.png)<br>
 Save the file and go back to the data folder.
 
-# Adding Script Files to Aseprite
+## Adding Script Files to Aseprite
 Back into the data folder. Find a folder named "scripts". You just need to put the script in that folder and you're done!<br>
 ![](https://i.imgur.com/ij9FmK0.png)<br>
 
-# Finally Done!
+## Finally Done!
 Now close Aseprite and re-launch the program. You should now be able to see a new option in the Edit menu.<br>
 ![](https://i.imgur.com/EiMHV9D.png)
 
-# I'm still having issues...
+## I'm still having issues...
 If you're still having issues, take the backup of gui.xml and restore it. You can contact me in the Aseprite Discord if you have any questions.
